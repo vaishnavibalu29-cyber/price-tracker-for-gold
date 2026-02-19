@@ -1,0 +1,6 @@
+body { font-family: Arial, sans-serif; background: #f4f4f4; margin: 0; padding: 20px; }
+.container { max-width: 1000px; margin: auto; background: white; padding: 20px; border-radius: 10px; box-shadow: 0 0 10px rgba(0,0,0,0.1); }
+h1 { text-align: center; color: #d4af37; }
+.price-card { text-align: center; font-size: 2em; font-weight: bold; color: #d4af37; margin: 20px 0; }
+#priceChart { max-height: 500px; width: 100%; }
+#refresh { display: block; margin: 20px auto; padding: 10px 20px; background: #d4af37; color: white; border: none; border-radius: 5px; cursor: pointer; }
